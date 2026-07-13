@@ -1,0 +1,48 @@
+{
+  "name": "opencode-memory",
+  "version": "0.1.0",
+  "description": "OpenCode plugin + commands for persistent, per-project episodic memory: a timestamped, append-only journal that auto-distills each session's work (throttled, cheap model) and is retrieved on demand — so new sessions start with the context they need without re-exploring the codebase and without bloating the always-loaded prompt. Ships /memory-init and /bb-init bootstrap commands.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "plugin",
+    "memory",
+    "context",
+    "session",
+    "journal",
+    "episodic-memory",
+    "ai",
+    "agent",
+    "bug-bounty"
+  ],
+  "license": "MIT",
+  "author": "Kyrielled",
+  "type": "module",
+  "main": "src/plugin.ts",
+  "exports": {
+    ".": "./src/plugin.ts"
+  },
+  "files": [
+    "src",
+    "commands",
+    "agent",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kyrielled/opencode-memory.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Kyrielled/opencode-memory/issues"
+  },
+  "homepage": "https://github.com/Kyrielled/opencode-memory#readme",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "latest",
+    "@types/node": "^22",
+    "typescript": "^5"
+  }
+}
